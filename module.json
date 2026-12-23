@@ -1,0 +1,9 @@
+{
+  "id": "cartographer",
+  "title": "Cartographer",
+  "description": "Appearance, labels and shared styles for native Foundry map notes.",
+  "version": "0.1.0",
+  "compatibility": {"minimum": "14", "verified": "14.371", "maximum": "14"},
+  "esmodules": ["scripts/main.mjs"],
+  "styles": ["styles/cartographer.css"]
+}
